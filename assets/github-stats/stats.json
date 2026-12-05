@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:19:25+00:00",
+  "generated_at": "2026-12-05T13:27:44+00:00",
   "username": "shamimwhois",
   "source": "GitHub REST API",
   "scope": "public profile, public repositories, and public events",
@@ -26,13 +26,9 @@
   },
   "public_events": {
     "window_days": 30,
-    "returned_events_in_window": 91,
+    "returned_events_in_window": 75,
     "api_note": "GitHub Events API is capped and is not a complete contribution history.",
     "daily_counts": [
-      {
-        "date": "2026-11-05",
-        "events": 8
-      },
       {
         "date": "2026-11-06",
         "events": 0
@@ -43,11 +39,11 @@
       },
       {
         "date": "2026-11-08",
-        "events": 4
+        "events": 3
       },
       {
         "date": "2026-11-09",
-        "events": 18
+        "events": 11
       },
       {
         "date": "2026-11-10",
@@ -148,6 +144,10 @@
       {
         "date": "2026-12-04",
         "events": 2
+      },
+      {
+        "date": "2026-12-05",
+        "events": 0
       }
     ]
   }
